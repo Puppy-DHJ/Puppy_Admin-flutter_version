@@ -42,9 +42,7 @@ puppy_blog/
 │   ├── models/               # 数据模型（Post / Schedule）
 │   ├── router/               # go_router 路由配置
 │   └── widgets/              # 通用组件（MainScaffold 底部导航）
-├── android/                  # Android 平台
-├── macos/                    # macOS 平台
-└── backup/                   # 历史代码备份（旧前后端一体版本）
+└── android/                  # Android 平台
 ```
 
 ## 快速开始
