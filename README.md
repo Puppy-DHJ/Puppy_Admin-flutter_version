@@ -41,7 +41,6 @@ puppy_blog/
 │   │   └── schedule_service.dart # 课表接口
 │   ├── models/               # 数据模型（Post / Schedule）
 │   ├── router/               # go_router 路由配置
-│   ├── utils/                # 工具（Markdown 样式等）
 │   └── widgets/              # 通用组件（MainScaffold 底部导航）
 ├── android/                  # Android 平台
 ├── macos/                    # macOS 平台
