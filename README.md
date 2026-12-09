@@ -34,6 +34,16 @@ puppy_blog/
 │   ├── main.dart             # 入口：初始化 host + 安装 token 拦截器
 │   ├── app.dart              # MaterialApp 外壳
 │   ├── views/                # 页面（首页/帖子/详情/发布/编辑/课表/登录/设置）
+│   │   ├── homeview.dart         # 首页
+│   │   ├── listview.dart         # 列表清单页面（后端没做）
+│   │   ├── loginview.dart        # 登录页面（仅管理员）
+│   │   ├── notfoundview.dart     # 页面未找到
+│   │   ├── postdetailsview.dart  # 帖子详细页面
+│   │   ├── postview.dart         # 帖子页面 
+│   │   ├── scheduleview.dart     # 课程表页面 
+│   │   ├── settingsview.dart     # 设置页面 
+│   │   ├── updateview.dart       # 更新帖子页面 
+│   │   └── uploadview.dart       # 上传页面
 │   ├── services/
 │   │   ├── api_client.dart       # Dio 单例 + baseUrl + Bearer token 拦截器
 │   │   ├── storage_service.dart  # SharedPreferences 封装（host / token / user）
