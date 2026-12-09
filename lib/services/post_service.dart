@@ -1,12 +1,23 @@
 import 'package:puppy_blog/models/post.dart';
 import 'package:puppy_blog/services/api_client.dart';
 
-Future<List<Post>> getAllPosts() async {
-  final res = await dio.post('/api/getposts', data: {});
-  final list = (res.data['list'] as List)
-      .map((e) => Post.fromJson(e as Map<String, dynamic>))
-      .toList();
-  return list;
+Future<List<Post>> getAllPosts({int pageSize = 10}) async {
+  final List<Post> all = [];
+  int page = 1;
+  while (true) {
+    final res = await dio.post(
+      '/api/getposts',
+      queryParameters: {'page': page, 'page_size': pageSize},
+    );
+    final list = (res.data['list'] as List)
+        .map((e) => Post.fromJson(e as Map<String, dynamic>))
+        .toList();
+    all.addAll(list);
+    final total = res.data['total'];
+    if (list.isEmpty || (total != null && all.length >= total)) break;
+    page++;
+  }
+  return all;
 }
 
 Future<Post?> getPostDetails(String id) async {
