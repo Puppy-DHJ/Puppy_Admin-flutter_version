@@ -84,8 +84,8 @@ flutter run -d <device_id>
 ```bash
 flutter build apk --release
 ```
-
 产物位于 `build/app/outputs/flutter-apk/app-release.apk`。
+
 **Web：**
 
 ```bash
